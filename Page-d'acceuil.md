@@ -1,6 +1,6 @@
-# # # # # **Aide à propos de GroupManage**
+**Aide à propos de GroupManage**
 
-## ## ## ## ## Page d’accueil
+Page d’accueil
 
 
 
