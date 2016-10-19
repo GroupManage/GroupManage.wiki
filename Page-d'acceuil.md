@@ -1,7 +1,6 @@
-**Aide à propos de GroupManage**
+# **Aide à propos de GroupManage**
 
-Page d’accueil  
-
+## Page d’accueil  
 
 
 GroupManage a été conçu pour l’organisation des TAP (Temps d’Accueil Périscolaire), mais peut fonctionner pour des traitements basés sur le même principe, c'est-à-dire pour toute répartition en fonction :  
@@ -19,3 +18,5 @@ Ainsi, une relecture est parfois nécessaire, que ce soit en entrée ou en sorti
 Pour toutes questions, suggestions, ou réclamations, veuillez vous adresser à groupmanage.assistance@gmail.com, ou veuillez poster un message dans l'onglet « Issues ».
 
 Merci de votre compréhension.
+
+***
